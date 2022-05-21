@@ -28,7 +28,9 @@ You should see a skeleton of the theme running. Don't worry if it looks barebone
 
 ## Add `.gitignore`, stage files, commit, and push
 
-Here's a basic `.gitignore` file that I use for my own site. Add it to the root of your project.
+Note: These are all very basic git operations but I wanted to add this section for completeness and to help less technical users.
+
+Here's a simple `.gitignore` file that I use for my own site. Add it to the root of your project so you don't accidentally commit any unnecessary files.
 
 ```
 ### Hugo ###
@@ -50,7 +52,7 @@ hugo.linux
 .DS_Store
 ```
 
-Next, create a new remote repository and add it as your upstream remote. Then push your first commit.
+Next, create a new remote repository, add it as a remote and commit/push your changes.
 
 ```
 git status
