@@ -18,6 +18,8 @@ git init
 git submodule add https://github.com/wjh18/hugo-liftoff.git themes/hugo-liftoff
 ```
 
+Add `theme = 'hugo-liftoff'` to your `config.toml`.
+
 Start the development server with `hugo server` and navigate to `localhost:1313` in your browser.
 
 You should see a skeleton of the theme running. Don't worry if it looks barebones now. Once we add the recommended config files to the project it will start to look better.
@@ -55,3 +57,9 @@ git commit -m "first commit"
 git remote add origin https://github.com/<user>/<repo-name>.git
 git push -u origin master
 ```
+
+# Example Config
+
+Hugo Liftoff includes an example config to get you started quickly.
+
+Copy the contents of the `config` directory within `themes/hugo-liftoff/exampleSite/` and paste it into the root of your project.
