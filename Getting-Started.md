@@ -11,6 +11,8 @@ These instructions are similar to those found in the [Hugo Quickstart](https://g
 
 ## Add theme
 
+Enter the following commands to install the theme.
+
 ```
 hugo new site my-new-site
 cd my-new-site
