@@ -18,4 +18,40 @@ git init
 git submodule add https://github.com/wjh18/hugo-liftoff.git themes/hugo-liftoff
 ```
 
-Add `theme = 'hugo-liftoff'` to your `config.toml` file.
+Start the development server with `hugo server` and navigate to `localhost:1313` in your browser.
+
+You should see a skeleton of the theme running. Don't worry if it looks barebones now. Once we add the recommended config files to the project it will start to look better.
+
+## Add `.gitignore`, stage files, commit, and push
+
+Here's a basic `.gitignore` file that I use for my own site. Add it to the root of your project.
+
+```
+### Hugo ###
+/public/
+/resources/_gen/
+.hugo_build.lock
+# Hugo Pipes
+/assets/jsconfig.json
+hugo_stats.json
+# Hugo executable may be added to repository
+hugo.exe
+hugo.darwin
+hugo.linux
+
+### JS ###
+/node_modules
+
+### System
+.DS_Store
+```
+
+Next, create a new remote repository and add it as your upstream remote. Then push your first commit.
+
+```
+git status
+git add .
+git commit -m "first commit"
+git remote add origin https://github.com/<user>/<repo-name>.git
+git push -u origin master
+```
