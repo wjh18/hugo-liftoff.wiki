@@ -7,12 +7,15 @@
 
 # Installation
 
-Follow the [Hugo Quickstart](https://gohugo.io/getting-started/quick-start/) instructions to get started.
+These instructions are similar to those found in the [Hugo Quickstart](https://gohugo.io/getting-started/quick-start/).
 
-`hugo new site my-new-site`
+## Add theme
 
 ```
+hugo new site my-new-site
 cd my-new-site
 git init
 git submodule add https://github.com/wjh18/hugo-liftoff.git themes/hugo-liftoff
 ```
+
+Add `theme = 'hugo-liftoff'` to your `config.toml` file.
