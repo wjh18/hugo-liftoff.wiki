@@ -11,7 +11,7 @@ These instructions are similar to those found in the [Hugo Quickstart](https://g
 
 ## Add theme
 
-Enter the following commands to install the theme.
+Enter the following commands in your terminal to install the theme.
 
 ```
 hugo new site my-new-site
@@ -26,7 +26,7 @@ Start the development server with `hugo server` and navigate to `localhost:1313`
 
 You should see a skeleton of the theme running. Don't worry if it looks barebones now. Once we add the recommended config files to the project it will start to look better.
 
-## Add `.gitignore`, stage files, commit, and push
+## Git
 
 Note: These are all very basic git operations but I wanted to add this section for completeness and to help less technical users.
 
