@@ -58,8 +58,12 @@ git remote add origin https://github.com/<user>/<repo-name>.git
 git push -u origin master
 ```
 
-# Example Config
+# Example Config, Content & Static
 
-Hugo Liftoff includes an example config to get you started quickly.
+Hugo Liftoff has example config, content and static files included to get you started quickly.
 
-Copy the contents of the `config` directory within `themes/hugo-liftoff/exampleSite/` and paste it into the root of your project.
+First, delete the existing `config.toml`, `content` and `static` directories in the root of your project.
+
+Copy the entire `config`, `content` and `static` directories within `themes/hugo-liftoff/exampleSite/` and paste them into the root of your project.
+
+Run the development server again and you should see a more complete site now.
