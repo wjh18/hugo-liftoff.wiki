@@ -62,13 +62,11 @@ git push -u origin master
 
 # Example Config & Content
 
-Hugo Liftoff has example config and content files included to get you started quickly.
+Hugo Liftoff has example config and content files included to get you started quickly. Here's how to add them.
 
-First, delete the existing `config.toml` and `content` directory in the root of your project.
-
-Copy the entire `config` and `content` directories within `themes/hugo-liftoff/exampleSite/` and paste them into the root of your project. Ignore the `static` folder for now, those files are for the NetlifyCMS setup.
-
-Run the development server again and you should see a more complete site now.
+* First, delete the existing `config.toml` and `content` directory in the root of your project.
+* Copy the entire `config` and `content` directories within `themes/hugo-liftoff/exampleSite/` and paste them into the root of your project. Ignore the `static` folder for now, those files are for the NetlifyCMS setup.
+* Run the development server again and you should see a more complete site now.
 
 ## Next steps
 
