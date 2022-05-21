@@ -58,12 +58,12 @@ git remote add origin https://github.com/<user>/<repo-name>.git
 git push -u origin master
 ```
 
-# Example Config, Content & Static
+# Example Config & Content
 
-Hugo Liftoff has example config, content and static files included to get you started quickly.
+Hugo Liftoff has example config and content files included to get you started quickly.
 
-First, delete the existing `config.toml`, `content` and `static` directories in the root of your project.
+First, delete the existing `config.toml` and `content` directory in the root of your project.
 
-Copy the entire `config`, `content` and `static` directories within `themes/hugo-liftoff/exampleSite/` and paste them into the root of your project.
+Copy the entire `config` and `content` directories within `themes/hugo-liftoff/exampleSite/` and paste them into the root of your project. Ignore the `static` folder for now, those files are for the NetlifyCMS setup.
 
 Run the development server again and you should see a more complete site now.
